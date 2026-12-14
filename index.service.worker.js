@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797131627|4108520';
+const CACHE_VERSION = '1797248842|3067604';
 /** @type {string} */
 const CACHE_PREFIX = 'Dominio-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
